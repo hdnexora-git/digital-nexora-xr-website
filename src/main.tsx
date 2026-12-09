@@ -11,10 +11,14 @@ import {
   AnalyticsTracker,
 } from "./analytics/googleAnalytics";
 
-// Initialize Google Analytics
+// Initialize GA4 before rendering the application
 initGA();
 
-const container = document.getElementById("root")!;
+const container = document.getElementById("root");
+
+if (!container) {
+  throw new Error("Root element not found");
+}
 
 const app = (
   <React.StrictMode>
@@ -25,7 +29,7 @@ const app = (
   </React.StrictMode>
 );
 
-// Preserve existing SSR hydration support
+// Preserve SSR hydration support
 if (container.hasChildNodes()) {
   ReactDOM.hydrateRoot(container, app);
 } else {
