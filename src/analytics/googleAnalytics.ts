@@ -55,3 +55,66 @@ export const AnalyticsTracker: React.FC = () => {
 
   return null;
 };
+
+type GAParams = Record<
+  string,
+  string | number | boolean
+>;
+
+// General GA4 event tracker
+export const trackGAEvent = (
+  eventName: string,
+  params: GAParams = {}
+): void => {
+  if (!initialized || !GA_ID) return;
+
+  ReactGA.event(eventName, params);
+
+  console.log("GA4 Event:", eventName, params);
+};
+
+// WhatsApp clicks
+export const trackWhatsAppClick = (
+  location = "unknown"
+) => {
+  trackGAEvent("click_whatsapp", {
+    button_location: location,
+  });
+};
+
+// Phone clicks
+export const trackPhoneClick = (
+  location = "unknown"
+) => {
+  trackGAEvent("click_phone", {
+    button_location: location,
+  });
+};
+
+// Email clicks
+export const trackEmailClick = (
+  location = "unknown"
+) => {
+  trackGAEvent("click_email", {
+    button_location: location,
+  });
+};
+
+// Consultation form started
+export const trackFormStart = () => {
+  trackGAEvent("form_start", {
+    form_name: "consultation_form",
+  });
+};
+
+// Successful form submission
+export const trackFormSubmit = () => {
+  trackGAEvent("form_submit", {
+    form_name: "consultation_form",
+  });
+
+  trackGAEvent("generate_lead", {
+    currency: "INR",
+    form_name: "consultation_form",
+  });
+};
