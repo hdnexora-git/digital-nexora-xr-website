@@ -36,3 +36,6 @@ yarn.lock
 # TypeScript build output
 *.tsbuildinfo
 vite.config.d.ts
+.env
+.env.local
+.env.*.local
