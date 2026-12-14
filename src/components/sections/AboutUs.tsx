@@ -30,7 +30,8 @@ const AboutUs = () => (
       </div>
       <div className="about-copy">
         <p>
-          HD NEXORA WEBTEC is a digital marketing and website solutions agency based in Coimbatore, Tamil Nadu.
+          HD NEXORA WEBTEC is a digital marketing company in Coimbatore, Tamil Nadu, that also designs and builds
+          websites.
         </p>
         <p>
           We help businesses build a stronger digital presence through strategic planning, creative execution and

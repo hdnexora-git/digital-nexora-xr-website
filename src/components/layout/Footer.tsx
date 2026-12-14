@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 
 import * as Assets from "../../assets";
+import { services } from "../../constants/content";
 import { useSectionNav } from "../../hooks/useSectionNav";
 
 const QUICK_LINKS = [
@@ -10,15 +11,6 @@ const QUICK_LINKS = [
   { id: "pricing", title: "Pricing" },
   { id: "work", title: "Our Work" },
   { id: "contact", title: "Contact" },
-];
-
-const SERVICES = [
-  "SEO",
-  "Local SEO",
-  "Social Media Marketing",
-  "Google Ads",
-  "Meta Ads",
-  "Website Development",
 ];
 
 const PHONES = [
@@ -66,9 +58,11 @@ const Footer = () => {
         <div>
           <h2 className="site-footer-heading">Our Services</h2>
           <ul className="site-footer-list">
-            {SERVICES.map((service) => (
-              <li key={service}>
-                <a {...sectionLink("services")}>{service}</a>
+            {services.map((service) => (
+              <li key={service.path}>
+                <Link className="site-footer-link" to={service.path}>
+                  {service.title}
+                </Link>
               </li>
             ))}
           </ul>

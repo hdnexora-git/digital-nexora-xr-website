@@ -1,3 +1,5 @@
+import { servicePages } from "./servicePages";
+
 // Update when a custom domain is connected.
 export const SITE_URL = "https://www.hdnexora.in";
 
@@ -9,15 +11,21 @@ export type RouteMeta = {
 };
 
 const DEFAULT_DESCRIPTION =
-  "HD NEXORA WEBTEC is a digital marketing and website solutions agency in Coimbatore, Tamil Nadu, offering SEO, local SEO, social media marketing, Google Ads, Meta Ads and website development.";
+  "HD Nexora Webtec is a digital marketing agency in Coimbatore offering SEO, local SEO, social media marketing, Google Ads, Meta Ads and website development.";
 
 export const routeMeta: Record<string, RouteMeta> = {
   "/": {
-    title: "HD NEXORA WEBTEC | Digital Marketing Agency in Coimbatore",
+    title: "Digital Marketing Agency in Coimbatore | HD Nexora",
     description: DEFAULT_DESCRIPTION,
     indexable: true,
     prerender: true,
   },
+  ...Object.fromEntries(
+    servicePages.map((page) => [
+      page.path,
+      { title: page.metaTitle, description: page.metaDescription, indexable: true, prerender: true },
+    ]),
+  ),
   "/privacy-policy": {
     // Placeholder: stays out of search results until its wording is final.
     title: "Privacy Policy | HD NEXORA WEBTEC",

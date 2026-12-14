@@ -23,8 +23,9 @@ if (!container) {
 const app = (
   <React.StrictMode>
     <BrowserRouter>
-      <AnalyticsTracker />
       <App />
+      {/* After App, so page views are sent with the new page's title. */}
+      <AnalyticsTracker />
     </BrowserRouter>
   </React.StrictMode>
 );

@@ -589,6 +589,55 @@
     line-height: 1.6;
   }
 
+  .agency-service-title a:hover,
+  .text-link {
+    color: var(--color-accent-light);
+  }
+
+  .agency-service-title a:hover,
+  .text-link:hover {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+
+  /* ---------- Service pages ---------- */
+
+  .service-hero {
+    padding-top: calc(var(--nav-height) + 4rem);
+    border-top: 0;
+    background: radial-gradient(ellipse 60% 80% at 85% 0%, rgba(17, 110, 249, 0.22), transparent 70%);
+  }
+
+  .service-hero .agency-hero-title {
+    max-width: 18ch;
+  }
+
+  .service-hero .agency-hero-description {
+    max-width: 42rem;
+  }
+
+  .service-breadcrumb {
+    display: flex;
+    gap: 0.6rem;
+    color: var(--color-text-subtle);
+    font-size: 0.9rem;
+  }
+
+  .service-breadcrumb a:hover {
+    color: var(--color-accent-light);
+  }
+
+  .service-details {
+    display: grid;
+    gap: 3.5rem;
+  }
+
+  .faq-list {
+    display: grid;
+    max-width: 52rem;
+    gap: 1rem;
+  }
+
   /* ---------- About ---------- */
 
   .about-grid {

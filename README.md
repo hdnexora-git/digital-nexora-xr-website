@@ -16,6 +16,7 @@ Website for HD NEXORA WEBTEC, a digital marketing and website solutions agency i
 | What | Where |
 | --- | --- |
 | Page copy (services, packages, process, industries…) | `src/constants/content.ts` |
+| Service landing pages (copy, keywords, meta tags) | `src/constants/servicePages.ts` |
 | Page titles, descriptions and indexing per route | `src/constants/seo.ts` |
 | Consultation form options | `src/constants/consultation.ts` (and the copy in `api/consultation.ts`) |
 | Home page sections | `src/components/sections/` |
@@ -30,7 +31,7 @@ npm install
 npm run dev        # local development at http://localhost:5173
 npm test           # unit tests (consultation function)
 npm run lint
-npm run build      # type check, client build, prerender of /, /privacy-policy and /terms-and-conditions
+npm run build      # type check, client build, prerender of the public pages
 ```
 
 `npm run build` renders the main pages to static HTML (`scripts/prerender.mjs`) so search engines and slow

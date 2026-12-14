@@ -1,31 +1,37 @@
 export const services = [
   {
     title: "Search Engine Optimisation (SEO)",
+    path: "/seo-services-coimbatore",
     description:
       "Improve your website's search visibility, attract relevant visitors and strengthen your organic presence on search engines.",
   },
   {
     title: "Local SEO",
+    path: "/local-seo-coimbatore",
     description:
       "Help customers discover your business in local search results through Google Business Profile optimisation, local keyword targeting and local visibility improvements.",
   },
   {
     title: "Social Media Marketing",
+    path: "/social-media-marketing-coimbatore",
     description:
       "Build brand awareness, engage your audience and maintain a consistent social media presence through strategic content and account management.",
   },
   {
     title: "Google Ads",
+    path: "/google-ads-management-coimbatore",
     description:
       "Reach potential customers through targeted Google advertising campaigns. Campaign management is available through a separate quotation.",
   },
   {
     title: "Meta Ads",
+    path: "/meta-ads-management-coimbatore",
     description:
       "Create and manage advertising campaigns across Facebook and Instagram to support brand awareness, enquiries and business growth. Management fees are quoted separately.",
   },
   {
     title: "Website Development",
+    path: "/website-development-coimbatore",
     description:
       "Build professional, responsive and user-friendly websites that communicate your brand and support your business objectives. Project-based pricing applies.",
   },
@@ -148,6 +154,29 @@ export const reasons = [
     description: "Clear communication, regular updates and a structured working process.",
   },
 ] as const;
+
+export const homeFaqs = [
+  {
+    question: "How do I choose the best digital marketing agency in Coimbatore?",
+    answer:
+      "Look for a clear scope, transparent pricing, regular reporting and honest expectations. Be careful with any agency that guarantees rankings or a fixed number of leads.",
+  },
+  {
+    question: "Do you offer digital marketing for small businesses and startups?",
+    answer:
+      "Yes. Our digital marketing packages start at ₹14,999 per month. The Starter Package is designed for businesses building a consistent social media presence.",
+  },
+  {
+    question: "What does an online marketing company do?",
+    answer:
+      "It helps customers find and trust your business online. We do this through SEO, local SEO, social media, Google Ads, Meta Ads and website development.",
+  },
+  {
+    question: "How does digital marketing bring in customers?",
+    answer:
+      "Search and ads reach people who are looking for your service, social media keeps your business familiar, and a clear website turns that interest into an enquiry.",
+  },
+];
 
 export const industries = [
   "Retail & Wholesale",

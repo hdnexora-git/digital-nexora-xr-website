@@ -6,6 +6,7 @@ import Process from "../components/sections/Process";
 import WhyChooseUs from "../components/sections/WhyChooseUs";
 import Industries from "../components/sections/Industries";
 import OurWork from "../components/sections/OurWork";
+import HomeFaq from "../components/sections/HomeFaq";
 import FinalCta from "../components/sections/FinalCta";
 
 const Home = () => (
@@ -18,6 +19,7 @@ const Home = () => (
     <WhyChooseUs />
     <Industries />
     <OurWork />
+    <HomeFaq />
     <FinalCta />
     <AboutUs />
     <Contact />

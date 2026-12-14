@@ -1,4 +1,5 @@
 import { Suspense, lazy, useRef } from 'react';
+import { Link } from 'react-router-dom';
 
 import { SectionWrapper } from '../../hoc';
 import { services } from '../../constants/content';
@@ -13,14 +14,20 @@ const Services = () => {
 
   return (
     <>
-      <SectionIntro eyebrow="Our Services" title="End-to-End Digital Marketing Solutions" />
+      <SectionIntro
+        eyebrow="Our Services"
+        title="Digital Marketing Services in Coimbatore"
+        lead="Choose a single service or combine several into one plan. Each is built around how your customers search, browse and buy."
+      />
 
       <div className="agency-services-layout">
         <ol className="agency-services">
           {services.map((service, index) => (
             <li key={service.title} className="agency-service">
               <p className="agency-service-label">{String(index + 1).padStart(2, '0')}</p>
-              <h3 className="agency-service-title">{service.title}</h3>
+              <h3 className="agency-service-title">
+                <Link to={service.path}>{service.title}</Link>
+              </h3>
               <p className="agency-service-text">{service.description}</p>
             </li>
           ))}

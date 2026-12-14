@@ -22,12 +22,12 @@ const Hero = () => {
         <div className="agency-hero-inner">
           <div className="agency-hero-copy">
             <motion.p className="agency-hero-label" {...fadeIn(0)}>
-              DIGITAL GROWTH PARTNER
+              BUILD YOUR DIGITAL PRESENCE. GROW YOUR BUSINESS.
             </motion.p>
 
             <motion.h1 className="agency-hero-title" {...fadeIn(0.08)}>
-              <span>Build Your Digital Presence.</span>{" "}
-              <span className="agency-hero-accent">Grow Your Business.</span>
+              <span>Digital Marketing Agency in Coimbatore</span>{" "}
+              <span className="agency-hero-accent">for Business Growth</span>
             </motion.h1>
 
             <motion.div className="agency-hero-description" {...fadeIn(0.16)}>

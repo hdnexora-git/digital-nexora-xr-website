@@ -1,4 +1,4 @@
-import { Routes, Route, useLocation } from "react-router-dom";
+import { Routes, Route, useLocation, useNavigationType } from "react-router-dom";
 import { Suspense, lazy, useEffect } from "react";
 
 import { NOT_FOUND_TITLE, routeMeta } from "./constants/seo";
@@ -8,17 +8,25 @@ import ConsultationProvider from "./components/ConsultationProvider";
 import Home from "./pages/Home";
 import NotFound from "./pages/NotFound";
 import LegalPage from "./pages/LegalPage";
+import ServicePage from "./pages/ServicePage";
 import { termsSections } from "./constants/content";
+import { servicePages } from "./constants/servicePages";
 
 const BookProjectPage = lazy(() => import("./pages/BookProjectPage"));
 
 // Router-agnostic so the same tree renders in the browser and in the build-time prerender.
 const App = () => {
   const { pathname } = useLocation();
+  const navigationType = useNavigationType();
 
   useEffect(() => {
-    document.title = routeMeta[pathname]?.title ?? NOT_FOUND_TITLE;
+    document.title = routeMeta[pathname.replace(/(.)\/+$/, "$1")]?.title ?? NOT_FOUND_TITLE;
   }, [pathname]);
+
+  // Start link navigations at the top; back/forward keeps the browser's scroll position.
+  useEffect(() => {
+    if (navigationType === "PUSH") window.scrollTo({ top: 0, behavior: "instant" });
+  }, [pathname, navigationType]);
 
   return (
     <ConsultationProvider>
@@ -30,6 +38,9 @@ const App = () => {
         <main id="main">
           <Routes>
             <Route path="/" element={<Home />} />
+            {servicePages.map((page) => (
+              <Route key={page.path} path={page.path} element={<ServicePage key={page.path} page={page} />} />
+            ))}
             <Route
               path="/book-project"
               element={
