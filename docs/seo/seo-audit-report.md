@@ -33,9 +33,6 @@ Core Web Vitals and Search Console data were not measured.
 | `/meta-ads-management-coimbatore` | Meta Ads Management in Coimbatore | Social Media, Google Ads |
 | `/website-development-coimbatore` | Website Development Company in Coimbatore | SEO, Google Ads |
 
-`keyword-mapping.csv` lists the 25 priority keywords for the live pages. Search volume, difficulty, CPC
-and position are left out because no verified figures are available.
-
 ## After publishing
 
 1. Submit the sitemap again in Google Search Console and request indexing for the six new pages.
