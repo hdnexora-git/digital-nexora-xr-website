@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 
+import { trackPhoneClick } from "../../analytics/googleAnalytics";
 import * as Assets from "../../assets";
 import { services } from "../../constants/content";
 import { useSectionNav } from "../../hooks/useSectionNav";
@@ -73,7 +74,7 @@ const Footer = () => {
           <ul className="site-footer-list">
             {PHONES.map((phone) => (
               <li key={phone.href}>
-                <a className="site-footer-link" href={phone.href}>
+                <a className="site-footer-link" href={phone.href} onClick={() => trackPhoneClick("footer")}>
                   {phone.display}
                 </a>
               </li>

@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 
+import { trackFormStart, trackFormSubmit, trackWhatsAppClick } from '../analytics/googleAnalytics';
 import { consultationBudgets, consultationServices } from '../constants/consultation';
 
 // Absolute so the static Hostinger copy of the site still reaches the Vercel function.
@@ -51,6 +52,7 @@ export default function ConsultationModal({ isOpen, topic, onClose }: Consultati
   const [fieldErrors, setFieldErrors] = useState<FieldErrors>({});
   const startedAt = useRef(0);
   const submitting = useRef(false);
+  const formStarted = useRef(false);
   const firstField = useRef<HTMLInputElement>(null);
 
   // Replace a message we filled in earlier, but never one the visitor typed.
@@ -80,6 +82,7 @@ export default function ConsultationModal({ isOpen, topic, onClose }: Consultati
   const handleClose = () => {
     if (reference) {
       setFormData(EMPTY_FORM);
+      formStarted.current = false;
       autoMessage.current = '';
       setReference(null);
     }
@@ -90,6 +93,10 @@ export default function ConsultationModal({ isOpen, topic, onClose }: Consultati
   const handleChange = (
     e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>
   ) => {
+    if (!formStarted.current) {
+      formStarted.current = true;
+      trackFormStart();
+    }
     const { name, value } = e.target;
     setFormData(prev => ({ ...prev, [name]: value }));
     setFieldErrors(prev => ({ ...prev, [name]: undefined }));
@@ -122,6 +129,8 @@ export default function ConsultationModal({ isOpen, topic, onClose }: Consultati
         return;
       }
       setReference(data.reference ?? '');
+      // The server answers suspected bots with success but no reference; those are not leads.
+      if (data.reference) trackFormSubmit();
     } catch {
       setError(
         "We couldn't reach our server. Please check your connection, or contact us on WhatsApp."
@@ -331,6 +340,7 @@ export default function ConsultationModal({ isOpen, topic, onClose }: Consultati
                       href={whatsappUrl(formData)}
                       target="_blank"
                       rel="noopener noreferrer"
+                      onClick={() => trackWhatsAppClick('consultation_form_error')}
                       className="underline hover:text-white"
                     >
                       Send these details on WhatsApp →

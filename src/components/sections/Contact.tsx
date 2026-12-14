@@ -1,5 +1,6 @@
 import { Suspense, lazy, useRef } from "react";
 
+import { trackPhoneClick, trackWhatsAppClick } from "../../analytics/googleAnalytics";
 import { SectionWrapper } from "../../hoc";
 import { useConsultation } from "../../hooks/useConsultation";
 import { useNearViewport } from "../../hooks/useNearViewport";
@@ -37,7 +38,9 @@ const Contact = () => {
               <div key={phone.href}>
                 <dt>{phone.label}</dt>
                 <dd>
-                  <a href={phone.href}>{phone.display}</a>
+                  <a href={phone.href} onClick={() => trackPhoneClick("contact_section")}>
+                    {phone.display}
+                  </a>
                 </dd>
               </div>
             ))}
@@ -48,7 +51,13 @@ const Contact = () => {
           </dl>
 
           <div className="contact-actions">
-            <a className="agency-button-primary" href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">
+            <a
+              className="agency-button-primary"
+              href={WHATSAPP_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => trackWhatsAppClick("contact_section")}
+            >
               Contact Us on WhatsApp
             </a>
             <button type="button" className="agency-button-secondary" onClick={() => openConsultation()}>
