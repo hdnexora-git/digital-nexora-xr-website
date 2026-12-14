@@ -33,23 +33,8 @@ Core Web Vitals and Search Console data were not measured.
 | `/meta-ads-management-coimbatore` | Meta Ads Management in Coimbatore | Social Media, Google Ads |
 | `/website-development-coimbatore` | Website Development Company in Coimbatore | SEO, Google Ads |
 
-`keyword-mapping.csv` lists the target page and status of all 255 keyword rows. Search volume, difficulty, CPC and
-position are blank because no verified figures are available.
-
-## Keywords held back
-
-- **E-commerce, content marketing, branding, lead generation:** not listed as services on the website.
-- **Localities (Gandhipuram, RS Puram and others):** near-identical locality pages risk being treated as doorway pages.
-- **Industries:** need real experience or examples to be useful.
-- **Informational questions:** assigned to a future blog. Several are already answered in the service page FAQs.
-
-## Suggested first blog topics
-
-1. How much does SEO cost in Coimbatore?
-2. SEO vs Google Ads: which should a small business choose?
-3. How to create a Google Business Profile and improve Google Maps ranking
-4. How to do keyword research for a local business
-5. What is technical SEO, and what is on-page SEO?
+`keyword-mapping.csv` lists the 25 priority keywords for the live pages. Search volume, difficulty, CPC
+and position are left out because no verified figures are available.
 
 ## After publishing
 
