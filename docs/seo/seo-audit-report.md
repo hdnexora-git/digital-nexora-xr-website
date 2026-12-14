@@ -25,13 +25,13 @@ Core Web Vitals and Search Console data were not measured.
 
 | Page | Primary topic | Links to |
 | --- | --- | --- |
-| `/` | Digital Marketing Agency in Coimbatore | All six services |
-| `/seo-services-coimbatore` | SEO Company in Coimbatore (includes technical and on-page SEO) | Local SEO, Website Development |
-| `/local-seo-coimbatore` | Local SEO Services in Coimbatore | SEO, Google Ads |
-| `/social-media-marketing-coimbatore` | Social Media Marketing in Coimbatore | Meta Ads, Local SEO |
-| `/google-ads-management-coimbatore` | Google Ads Agency in Coimbatore | Meta Ads, SEO |
-| `/meta-ads-management-coimbatore` | Meta Ads Management in Coimbatore | Social Media, Google Ads |
-| `/website-development-coimbatore` | Website Development Company in Coimbatore | SEO, Google Ads |
+| `/` | Digital Marketing Agency | All six services |
+| `/seo-services` | SEO Company (includes technical and on-page SEO) | Local SEO, Website Development |
+| `/local-seo` | Local SEO Services | SEO, Google Ads |
+| `/social-media-marketing` | Social Media Marketing | Meta Ads, Local SEO |
+| `/google-ads-management` | Google Ads Agency | Meta Ads, SEO |
+| `/meta-ads-management` | Meta Ads Management | Social Media, Google Ads |
+| `/website-development` | Website Development Company | SEO, Google Ads |
 
 ## After publishing
 

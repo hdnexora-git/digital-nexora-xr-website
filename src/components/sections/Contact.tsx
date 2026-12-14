@@ -30,7 +30,7 @@ const Contact = () => {
         <div className="surface-card contact-card">
           <div>
             <p className="contact-card-title">HD NEXORA WEBTEC</p>
-            <p className="contact-card-text">Coimbatore, Tamil Nadu, India</p>
+            <p className="contact-card-text">Tamil Nadu, India</p>
           </div>
 
           <dl className="contact-details">

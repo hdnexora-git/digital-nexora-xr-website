@@ -30,7 +30,7 @@ const AboutUs = () => (
       </div>
       <div className="about-copy">
         <p>
-          HD NEXORA WEBTEC is a digital marketing company in Coimbatore, Tamil Nadu, that also designs and builds
+          HD NEXORA WEBTEC is a digital marketing company in Tamil Nadu that also designs and builds
           websites.
         </p>
         <p>

@@ -26,7 +26,7 @@ const Hero = () => {
             </motion.p>
 
             <motion.h1 className="agency-hero-title" {...fadeIn(0.08)}>
-              <span>Digital Marketing Agency in Coimbatore</span>{" "}
+              <span>Digital Marketing Agency</span>{" "}
               <span className="agency-hero-accent">for Business Growth</span>
             </motion.h1>
 

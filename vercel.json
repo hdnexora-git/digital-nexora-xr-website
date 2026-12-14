@@ -5,15 +5,21 @@
       "has": [{ "type": "host", "value": "hdnexora.in" }],
       "destination": "https://www.hdnexora.in/$1",
       "permanent": true
-    }
+    },
+    { "source": "/seo-services-coimbatore", "destination": "/seo-services", "permanent": true },
+    { "source": "/local-seo-coimbatore", "destination": "/local-seo", "permanent": true },
+    { "source": "/social-media-marketing-coimbatore", "destination": "/social-media-marketing", "permanent": true },
+    { "source": "/google-ads-management-coimbatore", "destination": "/google-ads-management", "permanent": true },
+    { "source": "/meta-ads-management-coimbatore", "destination": "/meta-ads-management", "permanent": true },
+    { "source": "/website-development-coimbatore", "destination": "/website-development", "permanent": true }
   ],
   "rewrites": [
-    { "source": "/seo-services-coimbatore", "destination": "/seo-services-coimbatore/index.html" },
-    { "source": "/local-seo-coimbatore", "destination": "/local-seo-coimbatore/index.html" },
-    { "source": "/social-media-marketing-coimbatore", "destination": "/social-media-marketing-coimbatore/index.html" },
-    { "source": "/google-ads-management-coimbatore", "destination": "/google-ads-management-coimbatore/index.html" },
-    { "source": "/meta-ads-management-coimbatore", "destination": "/meta-ads-management-coimbatore/index.html" },
-    { "source": "/website-development-coimbatore", "destination": "/website-development-coimbatore/index.html" },
+    { "source": "/seo-services", "destination": "/seo-services/index.html" },
+    { "source": "/local-seo", "destination": "/local-seo/index.html" },
+    { "source": "/social-media-marketing", "destination": "/social-media-marketing/index.html" },
+    { "source": "/google-ads-management", "destination": "/google-ads-management/index.html" },
+    { "source": "/meta-ads-management", "destination": "/meta-ads-management/index.html" },
+    { "source": "/website-development", "destination": "/website-development/index.html" },
     { "source": "/privacy-policy", "destination": "/privacy-policy/index.html" },
     { "source": "/terms-and-conditions", "destination": "/terms-and-conditions/index.html" },
     { "source": "/((?!api/).*)", "destination": "/app-shell.html" }

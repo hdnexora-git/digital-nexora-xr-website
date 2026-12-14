@@ -17,14 +17,14 @@ export type ServicePageContent = {
 
 export const servicePages: ServicePageContent[] = [
   {
-    path: "/seo-services-coimbatore",
+    path: "/seo-services",
     name: "SEO Services",
-    metaTitle: "SEO Company in Coimbatore | SEO Services | HD Nexora",
+    metaTitle: "SEO Company | SEO Services | HD Nexora",
     metaDescription:
-      "HD Nexora Webtec is an SEO company in Coimbatore offering technical SEO, on-page SEO, website audits and keyword strategy with clear monthly reporting.",
-    h1: "SEO Company in Coimbatore",
+      "HD Nexora Webtec is an SEO company offering technical SEO, on-page SEO, website audits and keyword strategy with clear monthly reporting.",
+    h1: "SEO Company",
     intro: [
-      "HD NEXORA WEBTEC provides SEO services in Coimbatore for businesses that want to be found by people already searching for what they sell.",
+      "HD NEXORA WEBTEC provides SEO services for businesses that want to be found by people already searching for what they sell.",
       "We fix what holds your website back, match each page to a real customer search and report on progress every month.",
     ],
     includesTitle: "What Our SEO Services Include",
@@ -50,21 +50,21 @@ export const servicePages: ServicePageContent[] = [
     ],
     details: [
       {
-        title: "Technical SEO Services in Coimbatore",
+        title: "Technical SEO Services",
         paragraphs: [
           "A technical SEO audit shows whether Google can reach and read your pages. We check website crawlability and indexing, the XML sitemap, robots.txt, structured data (schema markup) and the reports in Google Search Console.",
           "We also look at website speed, mobile SEO and Core Web Vitals, because slow or unstable pages frustrate visitors as well as search engines.",
         ],
       },
       {
-        title: "On-Page SEO Services in Coimbatore",
+        title: "On-Page SEO Services",
         paragraphs: [
           "On-page optimisation starts with keyword mapping: one main topic for each page, so your own pages do not compete with each other.",
           "From there we improve the title tag, meta description, headings, image descriptions, internal linking and the content itself, including important landing pages.",
         ],
       },
       {
-        title: "An SEO Agency in Coimbatore That Explains Its Work",
+        title: "An SEO Agency That Explains Its Work",
         paragraphs: [
           "No agency controls Google's rankings. What we can control is the quality of the work: a technically sound website, useful content and steady improvement based on search data.",
           "We tell you what was done, what changed and what comes next, in plain language. Small businesses and startups get the same clear reporting as larger companies.",
@@ -73,7 +73,7 @@ export const servicePages: ServicePageContent[] = [
     ],
     faqs: [
       {
-        question: "How much does SEO cost in Coimbatore?",
+        question: "How much does SEO cost?",
         answer:
           "It depends on the size and condition of your website and on your competition. With us, basic on-page SEO is part of the Business Growth Package at ₹24,999 per month. The Professional Growth Package at ₹45,000 per month adds SEO strategy and agreed monthly optimisation. Standalone SEO projects are quoted separately.",
       },
@@ -88,23 +88,23 @@ export const servicePages: ServicePageContent[] = [
           "It depends on your website, competition and industry. SEO usually builds over several months, and we do not guarantee specific rankings.",
       },
       {
-        question: "How do I choose the best SEO company in Coimbatore?",
+        question: "How do I choose the best SEO company?",
         answer:
           "Ask what will be done each month, how it will be reported and who will do it. Avoid any company that promises a guaranteed first position on Google.",
       },
     ],
-    related: ["/local-seo-coimbatore", "/website-development-coimbatore"],
+    related: ["/local-seo", "/website-development"],
   },
   {
-    path: "/local-seo-coimbatore",
+    path: "/local-seo",
     name: "Local SEO",
-    metaTitle: "Local SEO Services in Coimbatore | HD Nexora",
+    metaTitle: "Local SEO Services | HD Nexora",
     metaDescription:
-      "Local SEO services in Coimbatore: Google Business Profile optimisation, Google Maps SEO and local keyword targeting to help nearby customers find you.",
-    h1: "Local SEO Services in Coimbatore",
+      "Local SEO services: Google Business Profile optimisation, Google Maps SEO and local keyword targeting to help nearby customers find you.",
+    h1: "Local SEO Services",
     intro: [
       "When someone nearby searches for your product or service, local SEO helps your business appear on Google Search and Google Maps.",
-      "HD NEXORA WEBTEC is a local SEO company in Coimbatore that helps businesses turn local searches into calls, visits and enquiries.",
+      "HD NEXORA WEBTEC is a local SEO company that helps businesses turn local searches into calls, visits and enquiries.",
     ],
     includesTitle: "What Our Local SEO Work Covers",
     includesLead: "Local visibility comes from accurate business information, relevant content and genuine customer feedback.",
@@ -129,7 +129,7 @@ export const servicePages: ServicePageContent[] = [
     ],
     details: [
       {
-        title: "Google Maps SEO in Coimbatore",
+        title: "Google Maps SEO",
         paragraphs: [
           "Google considers relevance, distance and prominence when it shows local results. We cannot change how far a searcher is from you, so we focus on making your business more relevant and better known.",
           "That means a complete profile, a website that clearly describes your services, and a simple habit of asking real customers for honest reviews.",
@@ -165,18 +165,18 @@ export const servicePages: ServicePageContent[] = [
           "No. Google decides local rankings, and position also varies with the searcher's location. We focus on improvements that support better visibility.",
       },
     ],
-    related: ["/seo-services-coimbatore", "/google-ads-management-coimbatore"],
+    related: ["/seo-services", "/google-ads-management"],
   },
   {
-    path: "/social-media-marketing-coimbatore",
+    path: "/social-media-marketing",
     name: "Social Media Marketing",
-    metaTitle: "Social Media Marketing Company in Coimbatore | HD Nexora",
+    metaTitle: "Social Media Marketing Company | HD Nexora",
     metaDescription:
-      "Social media marketing in Coimbatore with content planning, creative posts, reels, account management and monthly reports. Packages from ₹14,999 per month.",
-    h1: "Social Media Marketing Company in Coimbatore",
+      "Social media marketing with content planning, creative posts, reels, account management and monthly reports. Packages from ₹14,999 per month.",
+    h1: "Social Media Marketing Company",
     intro: [
       "An active, consistent social media presence helps people recognise and trust your business before they contact you.",
-      "HD NEXORA WEBTEC handles social media marketing in Coimbatore from content planning to publishing and reporting, so you can stay focused on running your business.",
+      "HD NEXORA WEBTEC handles social media marketing from content planning to publishing and reporting, so you can stay focused on running your business.",
     ],
     includesTitle: "What Our Social Media Marketing Services Include",
     includesLead: "The number of posts and reels depends on the monthly package you choose.",
@@ -229,18 +229,18 @@ export const servicePages: ServicePageContent[] = [
         answer: "No. Services run month to month unless something different is agreed in writing.",
       },
     ],
-    related: ["/meta-ads-management-coimbatore", "/local-seo-coimbatore"],
+    related: ["/meta-ads-management", "/local-seo"],
   },
   {
-    path: "/google-ads-management-coimbatore",
+    path: "/google-ads-management",
     name: "Google Ads Management",
-    metaTitle: "Google Ads Agency in Coimbatore | PPC | HD Nexora",
+    metaTitle: "Google Ads Agency | PPC | HD Nexora",
     metaDescription:
-      "Google Ads agency in Coimbatore for PPC campaign planning, setup, optimisation and reporting. Reach customers while they are searching for your services.",
-    h1: "Google Ads Agency in Coimbatore",
+      "Google Ads agency for PPC campaign planning, setup, optimisation and reporting. Reach customers while they are searching for your services.",
+    h1: "Google Ads Agency",
     intro: [
       "Google Ads puts your business in front of people at the moment they search for your product or service.",
-      "HD NEXORA WEBTEC provides Google Ads management in Coimbatore, with campaigns built around relevant enquiries and careful use of your budget.",
+      "HD NEXORA WEBTEC provides Google Ads management, with campaigns built around relevant enquiries and careful use of your budget.",
     ],
     includesTitle: "What Our Google Ads Services Include",
     includesLead: "Every campaign is planned around your service, location and budget.",
@@ -264,7 +264,7 @@ export const servicePages: ServicePageContent[] = [
     ],
     details: [
       {
-        title: "PPC Management for Coimbatore Businesses",
+        title: "PPC Management for Your Business",
         paragraphs: [
           "PPC means pay per click: you pay when someone clicks your ad. Good PPC management keeps that spend on searches that can become customers.",
           "Google Search ads suit people who are ready to enquire, while Google Display ads help more people become aware of your business. We recommend the format that fits your goal.",
@@ -295,18 +295,18 @@ export const servicePages: ServicePageContent[] = [
           "A focused page that matches the ad usually serves visitors better than a general homepage. We can build one as a separate website project.",
       },
     ],
-    related: ["/meta-ads-management-coimbatore", "/seo-services-coimbatore"],
+    related: ["/meta-ads-management", "/seo-services"],
   },
   {
-    path: "/meta-ads-management-coimbatore",
+    path: "/meta-ads-management",
     name: "Meta Ads Management",
-    metaTitle: "Meta Ads Management in Coimbatore | HD Nexora",
+    metaTitle: "Meta Ads Management | HD Nexora",
     metaDescription:
-      "Meta Ads management in Coimbatore for Facebook and Instagram: campaign planning, audience targeting, ad creatives, optimisation and clear reporting.",
-    h1: "Meta Ads Management in Coimbatore",
+      "Meta Ads management for Facebook and Instagram: campaign planning, audience targeting, ad creatives, optimisation and clear reporting.",
+    h1: "Meta Ads Management",
     intro: [
       "Facebook and Instagram ads introduce your business to people who match your ideal customer, even before they start searching.",
-      "As a Meta Ads agency in Coimbatore, HD NEXORA WEBTEC plans, sets up and manages campaigns that support brand awareness, enquiries and business growth.",
+      "As a Meta Ads agency, HD NEXORA WEBTEC plans, sets up and manages campaigns that support brand awareness, enquiries and business growth.",
     ],
     includesTitle: "What Meta Ads Management Includes",
     includesLead: "We manage the campaign from the first plan to the final report.",
@@ -361,18 +361,18 @@ export const servicePages: ServicePageContent[] = [
           "Yes. Meta reviews ads against its own policies and makes the final decision. If an ad is rejected, we review the reason and revise it where possible.",
       },
     ],
-    related: ["/social-media-marketing-coimbatore", "/google-ads-management-coimbatore"],
+    related: ["/social-media-marketing", "/google-ads-management"],
   },
   {
-    path: "/website-development-coimbatore",
+    path: "/website-development",
     name: "Website Development",
-    metaTitle: "Website Development Company in Coimbatore | HD Nexora",
+    metaTitle: "Website Development Company | HD Nexora",
     metaDescription:
-      "Website development company in Coimbatore for responsive business websites, corporate sites, landing pages and redesigns, planned with SEO in mind.",
-    h1: "Website Development Company in Coimbatore",
+      "Website development company for responsive business websites, corporate sites, landing pages and redesigns, planned with SEO in mind.",
+    h1: "Website Development Company",
     intro: [
       "Your website is often the first place a customer checks before calling you. It should load quickly, explain what you do and make contact easy.",
-      "HD NEXORA WEBTEC provides website design and website development services in Coimbatore for new businesses and for companies replacing an outdated site.",
+      "HD NEXORA WEBTEC provides website design and website development services for new businesses and for companies replacing an outdated site.",
     ],
     includesTitle: "Websites We Design and Build",
     includesLead: "Each project is quoted individually, based on its pages, features and content.",
@@ -396,7 +396,7 @@ export const servicePages: ServicePageContent[] = [
     ],
     details: [
       {
-        title: "A Web Design Company in Coimbatore That Plans for Search",
+        title: "A Web Design Company That Plans for Search",
         paragraphs: [
           "Good design and search visibility belong together. Because we also provide SEO, we consider page structure, headings, speed and mobile usability from the start.",
           "We begin with your goals and content, agree the scope in a proposal, then design, build, review with you and launch.",
@@ -432,6 +432,6 @@ export const servicePages: ServicePageContent[] = [
           "Without SEO, search engines may struggle to understand your pages or see which searches they answer. Planning for it during the build usually avoids rework later.",
       },
     ],
-    related: ["/seo-services-coimbatore", "/google-ads-management-coimbatore"],
+    related: ["/seo-services", "/google-ads-management"],
   },
 ];

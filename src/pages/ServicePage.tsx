@@ -17,7 +17,6 @@ const structuredData = (page: ServicePageContent) =>
         serviceType: page.name,
         description: page.metaDescription,
         url: `${SITE_URL}${page.path}`,
-        areaServed: { "@type": "City", name: "Coimbatore" },
         provider: { "@type": "ProfessionalService", name: "HD NEXORA WEBTEC", url: `${SITE_URL}/` },
       },
       {

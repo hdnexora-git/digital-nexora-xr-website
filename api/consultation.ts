@@ -139,8 +139,8 @@ const customerEmail = (enquiry: Enquiry, reference: string) => ({
   )}</strong>.</p>
 <p>Our team will review your details and get in touch to discuss a suitable digital growth strategy.</p>
 <p>Your reference: <strong>${reference}</strong></p>
-<p>Regards,<br>HD NEXORA WEBTEC<br>Coimbatore, Tamil Nadu, India</p>`,
-  text: `Hi ${enquiry.name},\n\nThank you for contacting HD NEXORA WEBTEC. We've received your consultation request for ${enquiry.service}.\n\nOur team will review your details and get in touch to discuss a suitable digital growth strategy.\n\nYour reference: ${reference}\n\nRegards,\nHD NEXORA WEBTEC\nCoimbatore, Tamil Nadu, India`,
+<p>Regards,<br>HD NEXORA WEBTEC<br>Tamil Nadu, India</p>`,
+  text: `Hi ${enquiry.name},\n\nThank you for contacting HD NEXORA WEBTEC. We've received your consultation request for ${enquiry.service}.\n\nOur team will review your details and get in touch to discuss a suitable digital growth strategy.\n\nYour reference: ${reference}\n\nRegards,\nHD NEXORA WEBTEC\nTamil Nadu, India`,
 });
 
 type FetchLike = (url: string, init: RequestInit) => Promise<{ ok: boolean; status: number }>;

@@ -16,7 +16,7 @@ const Services = () => {
     <>
       <SectionIntro
         eyebrow="Our Services"
-        title="Digital Marketing Services in Coimbatore"
+        title="Digital Marketing Services"
         lead="Choose a single service or combine several into one plan. Each is built around how your customers search, browse and buy."
       />
 

@@ -11,11 +11,11 @@ export type RouteMeta = {
 };
 
 const DEFAULT_DESCRIPTION =
-  "HD Nexora Webtec is a digital marketing agency in Coimbatore offering SEO, local SEO, social media marketing, Google Ads, Meta Ads and website development.";
+  "HD Nexora Webtec is a digital marketing agency offering SEO, local SEO, social media marketing, Google Ads, Meta Ads and website development.";
 
 export const routeMeta: Record<string, RouteMeta> = {
   "/": {
-    title: "Digital Marketing Agency in Coimbatore | HD Nexora",
+    title: "Digital Marketing Agency | HD Nexora",
     description: DEFAULT_DESCRIPTION,
     indexable: true,
     prerender: true,

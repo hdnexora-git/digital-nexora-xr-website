@@ -79,7 +79,7 @@ const Footer = () => {
                 </a>
               </li>
             ))}
-            <li className="site-footer-text">Coimbatore, Tamil Nadu, India</li>
+            <li className="site-footer-text">Tamil Nadu, India</li>
           </ul>
         </div>
       </div>

@@ -1,6 +1,6 @@
 # HD NEXORA WEBTEC
 
-Website for HD NEXORA WEBTEC, a digital marketing and website solutions agency in Coimbatore, Tamil Nadu.
+Website for HD NEXORA WEBTEC, a digital marketing and website solutions agency in Tamil Nadu.
 **Build Your Digital Presence. Grow Your Business.**
 
 ## Stack
