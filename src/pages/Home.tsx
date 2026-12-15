@@ -1,6 +1,5 @@
 import { AboutUs, Hero, Contact } from "../components";
 import Services from "../components/sections/Services";
-import Pricing from "../components/sections/Pricing";
 import AdditionalServices from "../components/sections/AdditionalServices";
 import Process from "../components/sections/Process";
 import WhyChooseUs from "../components/sections/WhyChooseUs";
@@ -13,7 +12,6 @@ const Home = () => (
   <>
     <Hero />
     <Services />
-    <Pricing />
     <AdditionalServices />
     <Process />
     <WhyChooseUs />

@@ -8,7 +8,7 @@ const AdditionalServices = () => {
 
   return (
     <>
-      <SectionIntro eyebrow="Additional Digital Services" title="Services Beyond Monthly Packages" />
+      <SectionIntro eyebrow="Additional Digital Services" title="Project-Based and Custom Work" />
 
       <div className="card-grid card-grid-4">
         {additionalServices.map((service) => (

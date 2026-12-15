@@ -15,7 +15,7 @@ Website for HD NEXORA WEBTEC, a digital marketing and website solutions agency i
 
 | What | Where |
 | --- | --- |
-| Page copy (services, packages, process, industries…) | `src/constants/content.ts` |
+| Page copy (services, process, industries…) | `src/constants/content.ts` |
 | Service landing pages (copy, keywords, meta tags) | `src/constants/servicePages.ts` |
 | Page titles, descriptions and indexing per route | `src/constants/seo.ts` |
 | Consultation form options | `src/constants/consultation.ts` (and the copy in `api/consultation.ts`) |

@@ -9,7 +9,6 @@ const QUICK_LINKS = [
   { id: "home", title: "Home" },
   { id: "about", title: "About Us" },
   { id: "services", title: "Services" },
-  { id: "pricing", title: "Pricing" },
   { id: "work", title: "Our Work" },
   { id: "contact", title: "Contact" },
 ];

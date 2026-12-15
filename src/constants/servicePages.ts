@@ -87,7 +87,7 @@ export const servicePages: ServicePageContent[] = [
       {
         question: "How much does SEO cost?",
         answer:
-          "It depends on the size and condition of your website and on your competition. With us, basic on-page SEO is part of the Business Growth Package at ₹24,999 per month. The Professional Growth Package at ₹45,000 per month adds SEO strategy and agreed monthly optimisation. Standalone SEO projects are quoted separately.",
+          "It depends on the size and condition of your website and on your competition. Share your website and goals, and we will prepare a quotation that lists the work included.",
       },
       {
         question: "Do you offer affordable SEO services for small businesses?",
@@ -169,7 +169,7 @@ export const servicePages: ServicePageContent[] = [
       {
         title: "Local Performance Reporting",
         paragraphs: [
-          "The Business Growth and Professional Growth packages include local SEO work and a monthly report. It explains what was done, what changed and what we suggest next.",
+          "When we manage your local SEO every month, you receive a monthly report. It explains what was done, what changed and what we suggest next.",
         ],
       },
       {
@@ -182,9 +182,9 @@ export const servicePages: ServicePageContent[] = [
     ],
     faqs: [
       {
-        question: "Is local SEO included in your monthly packages?",
+        question: "Can I get local SEO as a monthly service?",
         answer:
-          "Yes. The Business Growth Package includes local SEO activity and Google Business Profile optimisation. The Professional Growth Package includes ongoing management of both.",
+          "Yes. Monthly work can cover local SEO activity and ongoing management of your Google Business Profile. The exact scope is agreed in your proposal.",
       },
       {
         question: "How can I improve my Google Maps ranking?",
@@ -221,7 +221,7 @@ export const servicePages: ServicePageContent[] = [
       "As a social media marketing agency in Coimbatore, HD NEXORA WEBTEC handles everything from content planning to publishing and reporting, so you can stay focused on running your business.",
     ],
     includesTitle: "What Our Social Media Marketing Services Include",
-    includesLead: "The number of posts and reels depends on the monthly package you choose.",
+    includesLead: "The number of posts and reels each month is agreed in your proposal.",
     includes: [
       {
         title: "Content Planning",
@@ -249,13 +249,6 @@ export const servicePages: ServicePageContent[] = [
         ],
       },
       {
-        title: "Social Media Marketing Packages",
-        paragraphs: [
-          "The Starter Package is ₹14,999 per month with 8 creative posts and 2 reels. The Business Growth Package is ₹24,999 with 12 posts and 4 reels, and the Professional Growth Package is ₹45,000 with 16 posts and 8 reels.",
-          "All three include account management, content planning and a monthly performance report.",
-        ],
-      },
-      {
         title: "Instagram and Facebook Marketing",
         paragraphs: [
           "Instagram marketing suits businesses with something to show, while Facebook remains useful for reaching local communities and sharing updates. We agree the right platforms with you before planning content.",
@@ -265,8 +258,8 @@ export const servicePages: ServicePageContent[] = [
     ],
     faqs: [
       {
-        question: "Is the advertising budget included in the package?",
-        answer: "No. Advertising budgets and Meta Ads management fees are separate from the monthly package price.",
+        question: "Is the advertising budget included in the monthly fee?",
+        answer: "No. Advertising budgets and Meta Ads management fees are separate from the monthly social media fee.",
       },
       {
         question: "Do you shoot photos and videos?",
@@ -328,7 +321,7 @@ export const servicePages: ServicePageContent[] = [
         title: "Budget and Management Scope",
         paragraphs: [
           "There are two separate costs. The advertising budget is what you spend on clicks, and the management fee covers our planning, setup, optimisation and reporting.",
-          "We quote the management fee for your campaign before work begins. Neither cost is part of our monthly marketing packages.",
+          "We quote the management fee for your campaign before work begins. Neither cost is part of a monthly social media or SEO fee.",
         ],
       },
       {
@@ -414,7 +407,7 @@ export const servicePages: ServicePageContent[] = [
       {
         question: "How much does Meta Ads management cost?",
         answer:
-          "The management fee is quoted separately from our monthly packages, and your advertising budget is an additional cost.",
+          "The management fee is quoted separately for your campaign, and your advertising budget is an additional cost.",
       },
       {
         question: "What is the difference between Meta Ads and Google Ads?",
@@ -500,8 +493,8 @@ export const servicePages: ServicePageContent[] = [
           "Pricing is project-based and depends on the number of pages, the features and the content you need. Share your requirements and we will prepare a quotation.",
       },
       {
-        question: "Is website development included in the monthly packages?",
-        answer: "No. Website development and maintenance are quoted separately from our monthly marketing packages.",
+        question: "Is website development included in monthly marketing services?",
+        answer: "No. Website development and maintenance are quoted separately from monthly marketing services.",
       },
       {
         question: "Why does a website need SEO?",

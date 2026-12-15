@@ -707,14 +707,12 @@
   }
 
   .info-card:hover,
-  .pricing-card:hover,
   .industry-tile:hover {
     border-color: var(--color-line-strong);
     box-shadow: var(--card-glow);
     transform: translateY(-3px);
   }
 
-  .pricing-card,
   .industry-tile {
     transition: border-color 200ms ease, box-shadow 200ms ease, transform 200ms ease;
   }
@@ -772,87 +770,6 @@
     flex-shrink: 0;
     margin-top: 0.15rem;
     color: var(--color-accent-light);
-  }
-
-  /* ---------- Pricing ---------- */
-
-  .pricing-grid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 1.25rem;
-  }
-
-  .pricing-card {
-    display: flex;
-    flex-direction: column;
-    padding: 2rem;
-    border: 1px solid var(--color-line);
-    border-radius: var(--radius-lg);
-    background: var(--card-bg);
-  }
-
-  .pricing-name {
-    color: var(--color-accent-light);
-    font-size: 0.85rem;
-    font-weight: 700;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-  }
-
-  .pricing-price {
-    margin-top: 1rem;
-    color: var(--color-text);
-    font-family: var(--font-display);
-    font-size: clamp(2.25rem, 4vw, 2.75rem);
-    font-weight: 800;
-    line-height: 1;
-  }
-
-  .pricing-price span {
-    color: var(--color-text-subtle);
-    font-family: var(--font-body);
-    font-size: 1rem;
-    font-weight: 500;
-  }
-
-  .pricing-summary {
-    min-height: 3.2em;
-    margin-top: 1rem;
-    color: var(--color-text-muted);
-    line-height: 1.6;
-  }
-
-  .pricing-features {
-    flex: 1;
-    margin: 1.5rem 0 2rem;
-    padding-top: 1.5rem;
-    border-top: 1px solid var(--color-line);
-    font-size: 0.95rem;
-  }
-
-  .pricing-notes {
-    margin-top: 2rem;
-    padding: 1.75rem 2rem;
-    border: 1px dashed var(--color-line-strong);
-    border-radius: var(--radius-lg);
-  }
-
-  .pricing-notes h3 {
-    color: var(--color-text);
-    font-size: 1.05rem;
-    font-weight: 700;
-  }
-
-  .pricing-notes ul {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 0.6rem 2.5rem;
-    margin: 1rem 0 0;
-    padding-left: 1.1rem;
-    list-style: disc;
-    color: var(--color-text-subtle);
-    font-size: 0.92rem;
-    line-height: 1.55;
   }
 
   /* ---------- Process ---------- */
@@ -1077,13 +994,8 @@
       margin: 0 auto;
     }
 
-    .about-grid,
-    .pricing-grid {
+    .about-grid {
       grid-template-columns: 1fr;
-    }
-
-    .pricing-grid {
-      max-width: 34rem;
     }
 
     .card-grid-4 {
@@ -1098,10 +1010,6 @@
   @media (max-width: 767px) {
     .industry-grid {
       grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    .pricing-notes ul {
-      grid-template-columns: 1fr;
     }
   }
 
@@ -1129,9 +1037,7 @@
       grid-template-columns: 1fr;
     }
 
-    .pricing-card,
     .info-card,
-    .pricing-notes,
     .work-note {
       padding: 1.5rem;
     }
@@ -1155,7 +1061,6 @@
     .agency-button-primary:hover,
     .agency-button-secondary:hover,
     .info-card:hover,
-    .pricing-card:hover,
     .industry-tile:hover {
       transform: none;
     }

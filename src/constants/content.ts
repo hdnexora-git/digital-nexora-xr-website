@@ -37,70 +37,6 @@ export const services = [
   },
 ];
 
-export const packages = [
-  {
-    name: "Starter Package",
-    price: "₹14,999",
-    summary: "For businesses looking to establish a consistent social media presence.",
-    features: [
-      "8 social media creative posts per month",
-      "2 short-form reels per month",
-      "Social media account management",
-      "Content planning and monthly calendar",
-      "Basic profile optimisation",
-      "Monthly performance report",
-      "Monthly strategy review",
-    ],
-    cta: "Choose Starter Package",
-  },
-  {
-    name: "Business Growth Package",
-    price: "₹24,999",
-    summary: "For growing businesses looking to improve visibility and generate more relevant enquiries.",
-    features: [
-      "12 social media creative posts per month",
-      "4 short-form reels per month",
-      "Social media account management",
-      "Content strategy and monthly calendar",
-      "Basic on-page SEO activities",
-      "Google Business Profile optimisation",
-      "Local SEO activity",
-      "Monthly performance report",
-      "Monthly strategy and performance review",
-    ],
-    cta: "Choose Business Package",
-  },
-  {
-    name: "Professional Growth Package",
-    price: "₹45,000",
-    summary: "For businesses seeking a more comprehensive digital marketing strategy.",
-    features: [
-      "16 social media creative posts per month",
-      "8 short-form reels per month",
-      "Social media account management",
-      "Advanced content planning and strategy",
-      "SEO strategy and agreed monthly optimisation activities",
-      "Local SEO management",
-      "Google Business Profile management",
-      "Competitor and keyword analysis",
-      "Monthly analytics and performance reporting",
-      "Monthly strategy consultation",
-    ],
-    cta: "Choose Professional Package",
-  },
-];
-
-export const packageNotes = [
-  "Pricing is monthly.",
-  "Advertising budget is not included.",
-  "Google Ads and Meta Ads management fees are separate.",
-  "Website development is quoted separately.",
-  "Photography, professional video shoots, influencer fees and paid third-party tools are excluded unless specified in the proposal.",
-  "GST, if applicable, will be charged additionally.",
-  "Exact deliverables, platforms, revision limits and timelines will be documented in the client proposal.",
-  "Package commencement and renewal terms will be confirmed in the service agreement.",
-];
-
 export const additionalServices = [
   {
     title: "Google Ads Management",
@@ -164,7 +100,7 @@ export const homeFaqs = [
   {
     question: "Do you offer digital marketing for small businesses and startups?",
     answer:
-      "Yes. Our digital marketing packages start at ₹14,999 per month. The Starter Package is designed for businesses building a consistent social media presence.",
+      "Yes. You can start with a single service and add more as your business grows. We agree the scope and cost in a proposal before work begins.",
   },
   {
     question: "What does an online marketing company do?",

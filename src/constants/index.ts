@@ -5,7 +5,6 @@ export const navLinks: TNavLink[] = [
   { id: "about", title: "About" },
   { id: "services", title: "Services" },
   { id: "industries", title: "Industries" },
-  { id: "pricing", title: "Pricing" },
   { id: "work", title: "Our Work" },
   { id: "contact", title: "Contact" },
 ];
