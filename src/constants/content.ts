@@ -43,29 +43,6 @@ export const services = [
   },
 ];
 
-export const additionalServices = [
-  {
-    title: "Google Ads Management",
-    description:
-      "Custom campaign planning, setup, optimisation and performance reporting. Management fee quoted separately.",
-  },
-  {
-    title: "Meta Ads Management",
-    description:
-      "Facebook and Instagram campaign planning, setup, optimisation and reporting. Management fee quoted separately.",
-  },
-  {
-    title: "Website Development",
-    description:
-      "Business websites, corporate websites, landing pages and custom website solutions. Project-based quotation.",
-  },
-  {
-    title: "SEO Projects",
-    description:
-      "Custom SEO audits, technical improvements, keyword strategy and ongoing optimisation based on website requirements.",
-  },
-];
-
 export const processSteps = [
   { title: "Discover", description: "Understand your business, objectives, target audience and market." },
   { title: "Analyse", description: "Study your current digital presence, competitors and growth opportunities." },
