@@ -15,7 +15,7 @@ Date: 14 December 2026. Site: https://www.hdnexora.in/ (React 18, Vite 7, hosted
 | Sitemap and robots.txt | Valid | Six pages added to the sitemap |
 | Structured data | ProfessionalService on the site | Added Service and BreadcrumbList to service pages |
 | Image ALT text | Only decorative logo and icon images, with the name beside them; empty ALT is correct | None needed |
-| Unknown URLs | Return status 200 with `noindex`, not a true 404 | Open |
+| Unknown URLs | Returned status 200 with `noindex`, not a true 404 | Fixed: `404.html` is served with status 404 |
 | Privacy policy | Published as a placeholder with `noindex` | Open: needs final wording |
 | Our Work | No projects or client examples shown | Open: needs real work |
 

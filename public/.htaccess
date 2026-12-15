@@ -2,6 +2,7 @@
 DirectoryIndex index.html
 # Serve /privacy-policy without redirecting to /privacy-policy/.
 DirectorySlash Off
+ErrorDocument 404 /404.html
 
 <IfModule mod_rewrite.c>
   RewriteEngine On
@@ -13,9 +14,8 @@ DirectorySlash Off
   RewriteCond %{DOCUMENT_ROOT}/$1/index.html -f
   RewriteRule ^(.+?)/?$ $1/index.html [L]
 
-  # Real files are served as-is; every other route loads the client-side app shell.
-  RewriteCond %{REQUEST_FILENAME} !-f
-  RewriteRule ^ app-shell.html [L]
+  # Client-only route; any other unknown URL gets the 404 page.
+  RewriteRule ^book-project/?$ app-shell.html [L]
 </IfModule>
 
 <IfModule mod_expires.c>

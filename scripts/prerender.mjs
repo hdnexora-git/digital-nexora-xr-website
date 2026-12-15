@@ -8,7 +8,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const dist = join(root, "dist");
 const ssrEntry = join(root, "dist-ssr", "entry-server.js");
 
-const { render, routeMeta, SITE_URL } = await import(new URL(`file:///${ssrEntry.replace(/\\/g, "/")}`).href);
+const { render, routeMeta, NOT_FOUND_TITLE, SITE_URL } = await import(new URL(`file:///${ssrEntry.replace(/\\/g, "/")}`).href);
 
 const template = readFileSync(join(dist, "index.html"), "utf8");
 
@@ -32,9 +32,20 @@ const withMeta = (html, path, meta) => {
   return html;
 };
 
-// Client-only shell for routes that are not prerendered (and unknown URLs), so the browser
+// Client-only shell for routes that are not prerendered, so the browser
 // never hydrates the home page's markup against a different route.
 writeFileSync(join(dist, "app-shell.html"), withMeta(template, "/", { ...routeMeta["/"], indexable: false }));
+
+// Vercel serves this file with status 404 for any URL that has no file or rewrite.
+const notFoundMeta = { title: NOT_FOUND_TITLE, description: routeMeta["/"].description, indexable: false };
+writeFileSync(
+  join(dist, "404.html"),
+  replaceOnce(
+    withMeta(template, "/", notFoundMeta).replace(/\s*<link rel="canonical"[^>]*>/, ""),
+    /<div id="root"><\/div>/,
+    `<div id="root">${render("/404")}</div>`,
+  ),
+);
 
 for (const [path, meta] of Object.entries(routeMeta)) {
   if (!meta.prerender) continue;

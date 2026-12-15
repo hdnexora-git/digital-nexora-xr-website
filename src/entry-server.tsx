@@ -3,7 +3,7 @@ import { StaticRouter } from "react-router-dom/server";
 
 import App from "./App";
 
-export { routeMeta, SITE_URL } from "./constants/seo";
+export { NOT_FOUND_TITLE, routeMeta, SITE_URL } from "./constants/seo";
 
 export const render = (url: string) =>
   renderToString(

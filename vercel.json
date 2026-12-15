@@ -36,6 +36,9 @@
     { "source": "/services/product-photography/", "destination": "/services/product-photography/index.html" },
     { "source": "/privacy-policy", "destination": "/privacy-policy/index.html" },
     { "source": "/terms-and-conditions", "destination": "/terms-and-conditions/index.html" },
-    { "source": "/((?!api/).*)", "destination": "/app-shell.html" }
+    { "source": "/privacy-policy/", "destination": "/privacy-policy/index.html" },
+    { "source": "/terms-and-conditions/", "destination": "/terms-and-conditions/index.html" },
+    { "source": "/book-project", "destination": "/app-shell.html" },
+    { "source": "/book-project/", "destination": "/app-shell.html" }
   ]
 }
