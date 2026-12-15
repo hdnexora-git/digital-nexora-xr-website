@@ -127,7 +127,7 @@ export const servicePages: ServicePageContent[] = [
     includesLead: "Local visibility comes from accurate business information, relevant content and genuine customer feedback.",
     includes: [
       {
-        title: "Google Business Profile Optimisation",
+        title: "Complete Business Profile",
         description:
           "We complete and correct your categories, services, opening hours, photos and description. Many people still know it as Google My Business.",
       },
@@ -145,6 +145,13 @@ export const servicePages: ServicePageContent[] = [
       },
     ],
     details: [
+      {
+        title: "Google Business Profile Optimisation",
+        paragraphs: [
+          "Your profile is often the first thing a nearby customer sees. We choose the most accurate categories, list your services clearly, correct your contact details and opening hours, and organise your photos.",
+          "We also suggest a simple way to ask real customers for reviews and reply to them. We never use fake reviews, and Google makes the final decision on how a profile is shown.",
+        ],
+      },
       {
         title: "Google Maps SEO",
         paragraphs: [
