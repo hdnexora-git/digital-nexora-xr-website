@@ -6,6 +6,7 @@ export const consultationServices = [
   "Google Ads",
   "Meta Ads",
   "Website Development",
+  "Product Photography",
   "Monthly Marketing Service",
   "Not sure yet",
 ];

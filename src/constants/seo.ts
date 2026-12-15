@@ -11,11 +11,11 @@ export type RouteMeta = {
 };
 
 const DEFAULT_DESCRIPTION =
-  "HD Nexora helps Coimbatore businesses with digital marketing, SEO, website development and online growth services. Explore services and discuss your goals.";
+  "HD Nexora is a digital marketing company in Coimbatore for SEO, local SEO, social media marketing, website development and product photography.";
 
 export const routeMeta: Record<string, RouteMeta> = {
   "/": {
-    title: "Digital Marketing Agency in Coimbatore | HD Nexora",
+    title: "Digital Marketing Company in Coimbatore | HD Nexora",
     description: DEFAULT_DESCRIPTION,
     indexable: true,
     prerender: true,

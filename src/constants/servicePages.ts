@@ -23,10 +23,10 @@ export const servicePages: ServicePageContent[] = [
     path: "/services/seo-services/",
     indexable: true,
     name: "SEO Services",
-    metaTitle: "SEO Services in Coimbatore | HD Nexora",
+    metaTitle: "SEO Services in Coimbatore | SEO Company | HD Nexora",
     metaDescription:
       "Explore SEO services from HD Nexora in Coimbatore, including technical SEO, on-page optimisation, keyword research and performance reporting. Discuss your goals.",
-    h1: "SEO Services to Improve Your Website’s Google Visibility",
+    h1: "SEO Services in Coimbatore to Grow Your Google Visibility",
     cta: "Request an SEO consultation",
     intro: [
       "HD NEXORA WEBTEC is an SEO company in Coimbatore. Our SEO services are for businesses that want to be found by people already searching for what they sell.",
@@ -117,7 +117,7 @@ export const servicePages: ServicePageContent[] = [
     metaTitle: "Local SEO Services in Coimbatore | HD Nexora",
     metaDescription:
       "Improve local search visibility with HD Nexora's Local SEO services in Coimbatore. Explore Google Business Profile support, local optimisation and reporting.",
-    h1: "Local SEO Services for Businesses in Coimbatore",
+    h1: "Local SEO Services in Coimbatore for Google Maps and Search",
     cta: "Discuss your local search visibility",
     intro: [
       "When someone nearby searches for your product or service, local SEO helps your business appear on Google Search and Google Maps.",
@@ -214,7 +214,7 @@ export const servicePages: ServicePageContent[] = [
     metaTitle: "Social Media Marketing Agency in Coimbatore | HD Nexora",
     metaDescription:
       "Plan and manage your social media presence with HD Nexora in Coimbatore. Explore content planning, creative posts, publishing and performance reporting.",
-    h1: "Social Media Marketing for Businesses in Coimbatore",
+    h1: "Social Media Marketing Agency in Coimbatore",
     cta: "Discuss your social media goals",
     intro: [
       "An active, consistent social media presence helps people recognise and trust your business before they contact you.",
@@ -264,7 +264,7 @@ export const servicePages: ServicePageContent[] = [
       {
         question: "Do you shoot photos and videos?",
         answer:
-          "Professional photography and video shoots are not included unless your proposal says so. We can discuss them as an additional service.",
+          "We offer product photography as a separate service with its own quotation. Video shoots are not included unless your proposal says so.",
       },
       {
         question: "Is there a long-term contract?",
@@ -274,6 +274,7 @@ export const servicePages: ServicePageContent[] = [
     related: [
       { path: "/services/meta-ads-management/", note: "paid advertising on Facebook and Instagram, separate from organic posting." },
       { path: "/services/local-seo/", note: "visibility on Google Maps and in searches from nearby customers." },
+      { path: "/services/product-photography/", note: "product images for your posts, online store and catalogue." },
     ],
   },
   {
@@ -283,7 +284,7 @@ export const servicePages: ServicePageContent[] = [
     metaTitle: "Google Ads Management in Coimbatore | HD Nexora",
     metaDescription:
       "Explore Google Ads management from HD Nexora in Coimbatore, from campaign planning and setup to optimisation and reporting.",
-    h1: "Google Ads Management Focused on Qualified Business Enquiries",
+    h1: "Google Ads Management in Coimbatore",
     cta: "Discuss your Google Ads campaign",
     intro: [
       "Google Ads puts your business in front of people at the moment they search for your product or service.",
@@ -361,7 +362,7 @@ export const servicePages: ServicePageContent[] = [
     metaTitle: "Meta Ads Management in Coimbatore | HD Nexora",
     metaDescription:
       "Explore Facebook and Instagram advertising management with HD Nexora, including audience planning, campaign setup, creative testing and reporting.",
-    h1: "Facebook and Instagram Ads Management for Business Growth",
+    h1: "Meta Ads Management in Coimbatore for Facebook and Instagram",
     cta: "Discuss your Meta Ads campaign",
     intro: [
       "Facebook and Instagram ads introduce your business to people who match your ideal customer, even before they start searching.",
@@ -432,7 +433,7 @@ export const servicePages: ServicePageContent[] = [
     metaTitle: "Website Development Company in Coimbatore | HD Nexora",
     metaDescription:
       "Build a responsive business website with HD Nexora in Coimbatore. Explore website planning, design, development, performance foundations and support.",
-    h1: "Website Development for Growing Businesses in Coimbatore",
+    h1: "Website Development Company in Coimbatore",
     cta: "Request a website project discussion",
     intro: [
       "Your website is often the first place a customer checks before calling you. It should load quickly, explain what you do and make contact easy.",
@@ -466,7 +467,7 @@ export const servicePages: ServicePageContent[] = [
         ],
       },
       {
-        title: "Our Website Project Process",
+        title: "How Our Web Development Services Work",
         paragraphs: [
           "We begin with your goals and content, agree the scope in a proposal, then design, build, review with you and launch.",
           "The proposal lists the pages, features and content included, so you know what is covered before work begins.",
@@ -505,6 +506,82 @@ export const servicePages: ServicePageContent[] = [
     related: [
       { path: "/services/seo-services/", note: "unpaid visibility in Google's organic search results." },
       { path: "/services/google-ads-management/", note: "paid ads on Google, charged separately from SEO work." },
+    ],
+  },
+  {
+    path: "/services/product-photography/",
+    indexable: true,
+    name: "Product Photography",
+    metaTitle: "Product Photography Services in Coimbatore | HD Nexora",
+    metaDescription:
+      "Product photography services in Coimbatore for online stores, catalogues and social media. Tell HD Nexora about your products and get a quotation.",
+    h1: "Product Photography Services in Coimbatore",
+    cta: "Discuss your product photography requirements",
+    intro: [
+      "Online customers cannot pick up your product, so they judge it by its photos. Clear, consistent images help them understand what they are buying.",
+      "HD NEXORA WEBTEC provides product photography services for manufacturers, retailers and online sellers in Coimbatore.",
+    ],
+    includesTitle: "Where You Can Use Your Product Photos",
+    includesLead: "Tell us where the images will appear, so we can plan the right angles, backgrounds and sizes.",
+    includes: [
+      {
+        title: "E-commerce Listings",
+        description: "Clean images that show the product clearly on your own online store or on a marketplace.",
+      },
+      {
+        title: "Business Catalogues",
+        description: "A consistent set of photos for printed catalogues, digital brochures and price lists.",
+      },
+      {
+        title: "Social Media Posts",
+        description: "Product images planned for your Instagram and Facebook content.",
+      },
+      {
+        title: "Websites and Ads",
+        description: "Photos for your website, landing pages and advertising campaigns.",
+      },
+    ],
+    details: [
+      {
+        title: "How a Product Shoot Works",
+        paragraphs: [
+          "Start by sharing your product list, the number of items and a few reference images you like. We then agree the angles, background, editing and file formats in a proposal.",
+          "After the shoot, you review the images against what was agreed before they go into your listings or catalogue.",
+        ],
+      },
+      {
+        title: "E-commerce Product Photography",
+        paragraphs: [
+          "Marketplaces set their own rules for image size, background and text. Share the marketplace you sell on, and we will plan the images around its current guidelines.",
+          "A good listing usually needs more than one photo: a clear main image, other angles, and a close-up of the detail customers ask about.",
+        ],
+      },
+      {
+        title: "How to Prepare Your Products",
+        paragraphs: [
+          "Send clean, undamaged samples with their final packaging and labels. Mention any colour, texture or feature that must be shown accurately.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "How much does product photography cost?",
+        answer:
+          "It depends on the number of products, the images needed for each one, and the styling and editing involved. Share your list and we will prepare a quotation.",
+      },
+      {
+        question: "Is product photography included in social media marketing?",
+        answer: "No. It is quoted separately, but we can plan both together so your posts use the new photos.",
+      },
+      {
+        question: "What should I send before the shoot?",
+        answer:
+          "Send your product list, quantities, reference images and where the photos will be used. This helps us confirm the scope before work begins.",
+      },
+    ],
+    related: [
+      { path: "/services/social-media-marketing/", note: "organic content planning, posts, reels and account management." },
+      { path: "/services/website-development/", note: "a business website that presents your products clearly." },
     ],
   },
 ];

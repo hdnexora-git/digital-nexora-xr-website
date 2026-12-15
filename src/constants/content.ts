@@ -35,6 +35,12 @@ export const services = [
     description:
       "Build professional, responsive and user-friendly websites that communicate your brand and support your business objectives. Project-based pricing applies.",
   },
+  {
+    title: "Product Photography",
+    path: "/services/product-photography/",
+    description:
+      "Clear product images for online stores, catalogues, social media and advertising. Each shoot is quoted separately.",
+  },
 ];
 
 export const additionalServices = [
@@ -105,7 +111,7 @@ export const homeFaqs = [
   {
     question: "What does an online marketing company do?",
     answer:
-      "It helps customers find and trust your business online. We do this through SEO, local SEO, social media, Google Ads, Meta Ads and website development.",
+      "It helps customers find and trust your business online. We do this through SEO, local SEO, social media, Google Ads, Meta Ads, website development and product photography.",
   },
   {
     question: "How does digital marketing bring in customers?",

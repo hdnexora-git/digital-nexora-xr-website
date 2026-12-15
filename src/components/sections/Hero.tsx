@@ -26,14 +26,15 @@ const Hero = () => {
             </motion.p>
 
             <motion.h1 className="agency-hero-title" {...fadeIn(0.08)}>
-              <span>Digital Marketing and Website Solutions</span>{" "}
-              <span className="agency-hero-accent">for Coimbatore Businesses</span>
+              <span>Digital Marketing Company</span>{" "}
+              <span className="agency-hero-accent">in Coimbatore</span>
             </motion.h1>
 
             <motion.div className="agency-hero-description" {...fadeIn(0.16)}>
               <p>
                 HD NEXORA WEBTEC is a digital marketing agency in Coimbatore. We help businesses strengthen their online
-                presence through SEO, social media management, paid advertising and professional website development.
+                presence through SEO, local SEO, social media marketing, paid advertising, website development and product
+                photography.
               </p>
               <p>
                 From building brand awareness to generating quality enquiries, we create digital solutions aligned with
