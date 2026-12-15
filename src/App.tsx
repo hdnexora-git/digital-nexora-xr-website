@@ -5,6 +5,7 @@ import { NOT_FOUND_TITLE, routeMeta } from "./constants/seo";
 import { Navbar } from "./components";
 import Footer from "./components/layout/Footer";
 import ConsultationProvider from "./components/ConsultationProvider";
+import WhatsAppChat from "./components/WhatsAppChat";
 import Home from "./pages/Home";
 import NotFound from "./pages/NotFound";
 import LegalPage from "./pages/LegalPage";
@@ -66,6 +67,7 @@ const App = () => {
           </Routes>
         </main>
         <Footer />
+        <WhatsAppChat />
       </div>
     </ConsultationProvider>
   );

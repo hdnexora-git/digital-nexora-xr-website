@@ -1,6 +1,7 @@
 import { Suspense, lazy, useRef } from "react";
 
 import { trackPhoneClick, trackWhatsAppClick } from "../../analytics/googleAnalytics";
+import { generalMessage, whatsappUrl } from "../../constants/whatsapp";
 import { SectionWrapper } from "../../hoc";
 import { useConsultation } from "../../hooks/useConsultation";
 import { useNearViewport } from "../../hooks/useNearViewport";
@@ -12,10 +13,6 @@ const PHONES = [
   { label: "Phone", display: "+91 99437 11466", href: "tel:+919943711466" },
   { label: "Additional Contact", display: "+91 88383 58916", href: "tel:+918838358916" },
 ];
-
-const WHATSAPP_URL = `https://wa.me/919943711466?text=${encodeURIComponent(
-  "Hello HD NEXORA WEBTEC, I'd like to discuss digital marketing for my business."
-)}`;
 
 const Contact = () => {
   const openConsultation = useConsultation();
@@ -53,7 +50,7 @@ const Contact = () => {
           <div className="contact-actions">
             <a
               className="agency-button-primary"
-              href={WHATSAPP_URL}
+              href={whatsappUrl(generalMessage)}
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => trackWhatsAppClick("contact_section")}

@@ -4,6 +4,7 @@ import { Link } from 'react-router-dom';
 
 import { trackFormStart, trackFormSubmit, trackWhatsAppClick } from '../analytics/googleAnalytics';
 import { consultationBudgets, consultationServices } from '../constants/consultation';
+import { whatsappUrl } from '../constants/whatsapp';
 
 // Absolute so the static Hostinger copy of the site still reaches the Vercel function.
 const CONSULTATION_API = 'https://digital-nexora-xr-website-ten.vercel.app/api/consultation';
@@ -28,7 +29,7 @@ type FormData = typeof EMPTY_FORM;
 type FieldErrors = Partial<Record<keyof FormData, string>>;
 
 // Fallback when email can't be sent: hand the visitor's details to WhatsApp so the enquiry isn't lost.
-const whatsappUrl = (data: FormData) => {
+const enquiryUrl = (data: FormData) => {
   const lines = [
     'Hello HD NEXORA WEBTEC, I would like a free consultation.',
     '',
@@ -40,7 +41,7 @@ const whatsappUrl = (data: FormData) => {
     `Budget: ${data.budget}`,
     data.message ? `Message: ${data.message}` : '',
   ].filter((line, i) => i < 2 || !/:\s*$/.test(line));
-  return `https://wa.me/919943711466?text=${encodeURIComponent(lines.join('\n').trim())}`;
+  return whatsappUrl(lines.join('\n').trim());
 };
 
 export default function ConsultationModal({ isOpen, topic, onClose }: ConsultationModalProps) {
@@ -337,7 +338,7 @@ export default function ConsultationModal({ isOpen, topic, onClose }: Consultati
                   >
                     {error}{' '}
                     <a
-                      href={whatsappUrl(formData)}
+                      href={enquiryUrl(formData)}
                       target="_blank"
                       rel="noopener noreferrer"
                       onClick={() => trackWhatsAppClick('consultation_form_error')}
