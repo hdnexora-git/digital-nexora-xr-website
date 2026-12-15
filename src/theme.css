@@ -772,25 +772,13 @@
     color: var(--color-accent-light);
   }
 
-  /* ---------- WhatsApp chat ---------- */
+  /* ---------- WhatsApp button ---------- */
 
-  .whatsapp-chat {
+  .whatsapp-button {
     position: fixed;
     right: max(1.25rem, env(safe-area-inset-right));
     bottom: max(1.25rem, env(safe-area-inset-bottom));
     z-index: 25;
-    display: flex;
-    flex-direction: column;
-    align-items: flex-end;
-    gap: 0.9rem;
-    pointer-events: none;
-  }
-
-  .whatsapp-chat > * {
-    pointer-events: auto;
-  }
-
-  .whatsapp-toggle {
     display: grid;
     width: 3.75rem;
     height: 3.75rem;
@@ -799,71 +787,11 @@
     background: var(--color-whatsapp);
     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
     color: #ffffff;
-    font-size: 1.4rem;
-    line-height: 1;
     transition: transform 180ms ease;
   }
 
-  .whatsapp-toggle:hover {
+  .whatsapp-button:hover {
     transform: scale(1.05);
-  }
-
-  .whatsapp-panel {
-    width: min(21rem, calc(100vw - 2.5rem));
-    max-height: calc(100dvh - var(--nav-height) - 7rem);
-    overflow-y: auto;
-    border: 1px solid var(--color-line-strong);
-    border-radius: var(--radius-lg);
-    background: var(--color-bg-raised);
-    box-shadow: 0 18px 48px rgba(0, 0, 0, 0.55);
-  }
-
-  .whatsapp-panel-header {
-    display: flex;
-    align-items: center;
-    gap: 0.7rem;
-    padding: 1rem 1.25rem;
-    background: #075e54;
-    color: #ffffff;
-    font-weight: 700;
-  }
-
-  .whatsapp-panel-body {
-    padding: 1.1rem 1.25rem 1.25rem;
-    color: var(--color-text-muted);
-    font-size: 0.95rem;
-    line-height: 1.5;
-  }
-
-  .whatsapp-panel-body ul {
-    margin: 0.75rem 0 1rem;
-    padding: 0;
-    list-style: none;
-  }
-
-  .whatsapp-panel-body li + li {
-    border-top: 1px solid var(--color-line);
-  }
-
-  .whatsapp-panel-body li a {
-    display: block;
-    padding: 0.6rem 0;
-    color: var(--color-text);
-    font-weight: 500;
-  }
-
-  .whatsapp-panel-body li a:hover {
-    color: var(--color-accent-light);
-  }
-
-  .whatsapp-panel-general {
-    display: block;
-    padding: 0.75rem 1rem;
-    border-radius: var(--radius-sm);
-    background: var(--color-whatsapp);
-    color: #05111f;
-    font-weight: 700;
-    text-align: center;
   }
 
   /* ---------- Process ---------- */
