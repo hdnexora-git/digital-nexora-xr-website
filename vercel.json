@@ -6,6 +6,8 @@
       "destination": "https://www.hdnexora.in/$1",
       "permanent": true
     },
+    { "source": "/:page([Aa][Bb][Oo][Uu][Tt]|[Aa][Bb][Oo][Uu][Tt]-[Uu][Ss])", "destination": "/#about", "permanent": true },
+    { "source": "/:page([Aa][Bb][Oo][Uu][Tt]|[Aa][Bb][Oo][Uu][Tt]-[Uu][Ss])/", "destination": "/#about", "permanent": true },
     { "source": "/seo-services-coimbatore", "destination": "/services/seo-services/", "permanent": true },
     { "source": "/local-seo-coimbatore", "destination": "/services/local-seo/", "permanent": true },
     { "source": "/social-media-marketing-coimbatore", "destination": "/services/social-media-marketing/", "permanent": true },
