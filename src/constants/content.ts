@@ -133,7 +133,7 @@ export const termsSections: { title: string; blocks: (string | string[])[] }[] =
   {
     title: "Monthly Service",
     blocks: [
-      "HD NEXORA WEBTEC provides digital marketing services on a monthly basis. The selected services, package features and deliverables will be provided as mutually agreed in the client proposal.",
+      "HD NEXORA WEBTEC provides digital marketing services on a monthly basis. The selected services, features and deliverables will be provided as mutually agreed in the client proposal.",
     ],
   },
   {
@@ -153,11 +153,11 @@ export const termsSections: { title: string; blocks: (string | string[])[] }[] =
     blocks: [
       "First Month:",
       [
-        "50% of the agreed monthly package fee must be paid in advance before the commencement of services.",
+        "50% of the agreed monthly service fee must be paid in advance before the commencement of services.",
         "The remaining 50% must be paid at the end of the first service month.",
       ],
       "From the Second Month Onwards:",
-      ["The full agreed monthly package fee must be paid in advance for each subsequent month."],
+      ["The full agreed monthly service fee must be paid in advance for each subsequent month."],
       "Services may be paused if payments are delayed, subject to prior communication with the client.",
     ],
   },
@@ -171,7 +171,7 @@ export const termsSections: { title: string; blocks: (string | string[])[] }[] =
   {
     title: "Service Scope & Additional Charges",
     blocks: [
-      "Only the services and deliverables included in the selected package or approved proposal are covered by the agreed monthly fee.",
+      "Only the services and deliverables included in the approved proposal are covered by the agreed monthly fee.",
       "The following are charged separately unless explicitly included in a written agreement:",
       [
         "Google Ads and Meta Ads advertising budgets.",
