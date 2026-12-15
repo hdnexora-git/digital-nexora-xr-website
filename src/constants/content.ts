@@ -1,37 +1,37 @@
 export const services = [
   {
     title: "Search Engine Optimisation (SEO)",
-    path: "/seo-services",
+    path: "/services/seo-services/",
     description:
       "Improve your website's search visibility, attract relevant visitors and strengthen your organic presence on search engines.",
   },
   {
     title: "Local SEO",
-    path: "/local-seo",
+    path: "/services/local-seo/",
     description:
       "Help customers discover your business in local search results through Google Business Profile optimisation, local keyword targeting and local visibility improvements.",
   },
   {
     title: "Social Media Marketing",
-    path: "/social-media-marketing",
+    path: "/services/social-media-marketing/",
     description:
       "Build brand awareness, engage your audience and maintain a consistent social media presence through strategic content and account management.",
   },
   {
     title: "Google Ads",
-    path: "/google-ads-management",
+    path: "/services/google-ads-management/",
     description:
       "Reach potential customers through targeted Google advertising campaigns. Campaign management is available through a separate quotation.",
   },
   {
     title: "Meta Ads",
-    path: "/meta-ads-management",
+    path: "/services/meta-ads-management/",
     description:
       "Create and manage advertising campaigns across Facebook and Instagram to support brand awareness, enquiries and business growth. Management fees are quoted separately.",
   },
   {
     title: "Website Development",
-    path: "/website-development",
+    path: "/services/website-development/",
     description:
       "Build professional, responsive and user-friendly websites that communicate your brand and support your business objectives. Project-based pricing applies.",
   },

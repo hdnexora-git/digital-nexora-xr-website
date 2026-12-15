@@ -23,17 +23,27 @@ Core Web Vitals and Search Console data were not measured.
 
 ## Page and keyword map
 
-| Page | Primary topic | Links to |
-| --- | --- | --- |
-| `/` | Digital Marketing Agency | All six services |
-| `/seo-services` | SEO Company (includes technical and on-page SEO) | Local SEO, Website Development |
-| `/local-seo` | Local SEO Services | SEO, Google Ads |
-| `/social-media-marketing` | Social Media Marketing | Meta Ads, Local SEO |
-| `/google-ads-management` | Google Ads Agency | Meta Ads, SEO |
-| `/meta-ads-management` | Meta Ads Management | Social Media, Google Ads |
-| `/website-development` | Website Development Company | SEO, Google Ads |
+Updated 15 December 2026 from `seo/HD_Nexora_SEO_Implementation_Master.csv`.
+
+| Page | Primary keyword | Supporting keyword | Links to |
+| --- | --- | --- | --- |
+| `/` | digital marketing agency in Coimbatore | | All six services |
+| `/services/seo-services/` | SEO services | SEO company | Local SEO, Website Development |
+| `/services/local-seo/` | local SEO services | Google Business Profile optimisation | SEO, Google Ads |
+| `/services/social-media-marketing/` | social media marketing agency | social media marketing services | Meta Ads, Local SEO |
+| `/services/google-ads-management/` | Google Ads management | | Meta Ads, SEO |
+| `/services/meta-ads-management/` | Meta Ads management | | Social Media, Google Ads |
+| `/services/website-development/` | website development company | web development services | SEO, Google Ads |
+
+The earlier root-level service URLs redirect to these pages.
+
+Google Ads and Meta Ads are P2 in the CSV: both pages are live for visitors but set to `noindex` and left out of the sitemap until keyword demand is validated. To index one, set `indexable: true` in `src/constants/servicePages.ts` and add it to `public/sitemap.xml`.
+
+Not published, because the service has not been confirmed as offered: Product Photography, Business Growth Consulting, WhatsApp Catalogue & Order System, Business Automation.
+
+Left out of the CSV wording: conversion tracking (not confirmed as a deliverable) and portfolio sections (no projects to show yet).
 
 ## After publishing
 
-1. Submit the sitemap again in Google Search Console and request indexing for the six new pages.
+1. Submit the sitemap again in Google Search Console and request indexing for the four indexable service pages.
 2. Export Queries and Pages after four to eight weeks, then adjust titles and content using real data.

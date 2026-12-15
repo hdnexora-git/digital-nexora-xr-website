@@ -20,7 +20,9 @@ const App = () => {
   const navigationType = useNavigationType();
 
   useEffect(() => {
-    document.title = routeMeta[pathname.replace(/(.)\/+$/, "$1")]?.title ?? NOT_FOUND_TITLE;
+    // Service paths end in a slash and the other routes do not; accept either form.
+    const path = pathname.replace(/(.)\/+$/, "$1");
+    document.title = (routeMeta[path] ?? routeMeta[`${path}/`])?.title ?? NOT_FOUND_TITLE;
   }, [pathname]);
 
   // Start link navigations at the top; back/forward keeps the browser's scroll position.

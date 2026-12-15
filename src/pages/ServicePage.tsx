@@ -13,7 +13,7 @@ const structuredData = (page: ServicePageContent) =>
     "@graph": [
       {
         "@type": "Service",
-        name: page.h1,
+        name: page.name,
         serviceType: page.name,
         description: page.metaDescription,
         url: `${SITE_URL}${page.path}`,
@@ -31,7 +31,10 @@ const structuredData = (page: ServicePageContent) =>
 
 const ServicePage = ({ page }: { page: ServicePageContent }) => {
   const openConsultation = useConsultation();
-  const related = servicePages.filter((other) => page.related.includes(other.path));
+  const related = page.related.flatMap(({ path, note }) => {
+    const other = servicePages.find((service) => service.path === path);
+    return other ? [{ path, note, name: other.name }] : [];
+  });
 
   return (
     <>
@@ -51,7 +54,7 @@ const ServicePage = ({ page }: { page: ServicePageContent }) => {
             ))}
           </div>
           <button type="button" className="agency-button-primary mt-8" onClick={() => openConsultation(page.name)}>
-            Book a Free Consultation <span aria-hidden="true">→</span>
+            {page.cta} <span aria-hidden="true">→</span>
           </button>
         </div>
       </section>
@@ -82,17 +85,17 @@ const ServicePage = ({ page }: { page: ServicePageContent }) => {
               ))}
             </div>
           ))}
-          <p className="section-lead">
-            Related services:{" "}
-            {related.map((other, i) => (
-              <span key={other.path}>
-                {i > 0 && " and "}
+          <div>
+            <h2 className="section-title">Related Services</h2>
+            {related.map((other) => (
+              <p key={other.path} className="section-lead mt-5">
                 <Link to={other.path} className="text-link">
                   {other.name}
                 </Link>
-              </span>
+                : {other.note}
+              </p>
             ))}
-          </p>
+          </div>
         </div>
       </section>
 
