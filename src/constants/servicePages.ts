@@ -278,7 +278,7 @@ export const servicePages: ServicePageContent[] = [
   },
   {
     path: "/services/google-ads-management/",
-    indexable: false,
+    indexable: true,
     name: "Google Ads Management",
     metaTitle: "Google Ads Management in Coimbatore | HD Nexora",
     metaDescription:
@@ -356,7 +356,7 @@ export const servicePages: ServicePageContent[] = [
   },
   {
     path: "/services/meta-ads-management/",
-    indexable: false,
+    indexable: true,
     name: "Meta Ads Management",
     metaTitle: "Meta Ads Management in Coimbatore | HD Nexora",
     metaDescription:

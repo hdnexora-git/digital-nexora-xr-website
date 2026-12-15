@@ -37,7 +37,7 @@ Updated 15 December 2026 from `seo/HD_Nexora_SEO_Implementation_Master.csv`.
 
 The earlier root-level service URLs redirect to these pages.
 
-Google Ads and Meta Ads are P2 in the CSV: both pages are live for visitors but set to `noindex` and left out of the sitemap until keyword demand is validated. To index one, set `indexable: true` in `src/constants/servicePages.ts` and add it to `public/sitemap.xml`.
+Google Ads and Meta Ads are P2 in the CSV. Both are existing services, so their pages were opened to search engines on 15 December 2026. Keyword demand for the two exact phrases is still unmeasured.
 
 Not published, because the service has not been confirmed as offered: Product Photography, Business Growth Consulting, WhatsApp Catalogue & Order System, Business Automation.
 
@@ -45,5 +45,5 @@ Left out of the CSV wording: conversion tracking (not confirmed as a deliverable
 
 ## After publishing
 
-1. Submit the sitemap again in Google Search Console and request indexing for the four indexable service pages.
+1. Submit the sitemap again in Google Search Console and request indexing for the six service pages.
 2. Export Queries and Pages after four to eight weeks, then adjust titles and content using real data.
