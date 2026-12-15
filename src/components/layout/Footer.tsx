@@ -85,7 +85,12 @@ const Footer = () => {
 
       <div className="site-container site-footer-bottom">
         <p>© {new Date().getFullYear()} HD NEXORA WEBTEC. All Rights Reserved.</p>
-        <ul className="flex list-none gap-6">
+        <ul className="flex list-none flex-wrap gap-x-6 gap-y-2">
+          <li>
+            <Link className="site-footer-link" to="/our-team">
+              Our Team
+            </Link>
+          </li>
           <li>
             <Link className="site-footer-link" to="/privacy-policy">
               Privacy Policy

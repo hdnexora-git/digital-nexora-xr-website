@@ -34,6 +34,8 @@
     { "source": "/services/meta-ads-management/", "destination": "/services/meta-ads-management/index.html" },
     { "source": "/services/website-development/", "destination": "/services/website-development/index.html" },
     { "source": "/services/product-photography/", "destination": "/services/product-photography/index.html" },
+    { "source": "/our-team", "destination": "/our-team/index.html" },
+    { "source": "/our-team/", "destination": "/our-team/index.html" },
     { "source": "/privacy-policy", "destination": "/privacy-policy/index.html" },
     { "source": "/terms-and-conditions", "destination": "/terms-and-conditions/index.html" },
     { "source": "/privacy-policy/", "destination": "/privacy-policy/index.html" },

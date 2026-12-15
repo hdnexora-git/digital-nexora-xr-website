@@ -26,6 +26,13 @@ export const routeMeta: Record<string, RouteMeta> = {
       { title: page.metaTitle, description: page.metaDescription, indexable: page.indexable, prerender: true },
     ]),
   ),
+  "/our-team": {
+    title: "Dhanush Kumar S & Hariharasudhan M | HD NEXORA WEBTEC",
+    description:
+      "Meet Dhanush Kumar S and Hariharasudhan M, the team behind HD NEXORA WEBTEC, a digital marketing and website development company in Coimbatore.",
+    indexable: true,
+    prerender: true,
+  },
   "/privacy-policy": {
     // Placeholder: stays out of search results until its wording is final.
     title: "Privacy Policy | HD NEXORA WEBTEC",

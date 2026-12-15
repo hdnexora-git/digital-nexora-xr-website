@@ -10,6 +10,7 @@ import Home from "./pages/Home";
 import NotFound from "./pages/NotFound";
 import LegalPage from "./pages/LegalPage";
 import ServicePage from "./pages/ServicePage";
+import TeamPage from "./pages/TeamPage";
 import { termsSections } from "./constants/content";
 import { servicePages } from "./constants/servicePages";
 
@@ -52,6 +53,7 @@ const App = () => {
                 </Suspense>
               }
             />
+            <Route path="/our-team" element={<TeamPage />} />
             <Route path="/privacy-policy" element={<LegalPage title="Privacy Policy" />} />
             <Route
               path="/terms-and-conditions"

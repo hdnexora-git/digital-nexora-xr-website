@@ -1,18 +1,9 @@
+import { Link } from "react-router-dom";
+
 import { SectionWrapper } from "../../hoc";
-import { approach } from "../../constants/content";
+import { approach, team } from "../../constants/content";
 import Icon from "../Icon";
 import SectionIntro from "./SectionIntro";
-
-const team = [
-  {
-    name: "S. Dhanush Kumar",
-    role: "B.E. (Electronics & Instrumentation Engineering) | AI & Machine Learning Engineer | Website Development Manager",
-  },
-  {
-    name: "M. Hariharasudhan",
-    role: "BBA CA | Finance & Marketing Expert | Logistics & Transport Specialist",
-  },
-];
 
 const AboutUs = () => (
   <div className="about-grid">
@@ -28,6 +19,9 @@ const AboutUs = () => (
           </figure>
         ))}
       </div>
+      <Link to="/our-team" className="text-link">
+        Meet our team
+      </Link>
       <div className="about-copy">
         <p>
           HD NEXORA WEBTEC is a digital marketing company in Tamil Nadu that also designs and builds

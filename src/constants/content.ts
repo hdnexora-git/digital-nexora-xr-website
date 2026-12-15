@@ -43,6 +43,23 @@ export const services = [
   },
 ];
 
+export const team = [
+  {
+    name: "S. Dhanush Kumar",
+    fullName: "Dhanush Kumar S",
+    jobTitle: "Website Development Manager",
+    role: "B.E. (Electronics & Instrumentation Engineering) | AI & Machine Learning Engineer | Website Development Manager",
+    bio: "Dhanush Kumar S is the Website Development Manager at HD NEXORA WEBTEC in Coimbatore, with a background in electronics and instrumentation engineering, AI and machine learning.",
+  },
+  {
+    name: "M. Hariharasudhan",
+    fullName: "Hariharasudhan M",
+    jobTitle: "Finance & Marketing Expert",
+    role: "BBA CA | Finance & Marketing Expert | Logistics & Transport Specialist",
+    bio: "Hariharasudhan M is a finance and marketing expert at HD NEXORA WEBTEC in Coimbatore, with a background in business administration, logistics and transport.",
+  },
+];
+
 export const processSteps = [
   { title: "Discover", description: "Understand your business, objectives, target audience and market." },
   { title: "Analyse", description: "Study your current digital presence, competitors and growth opportunities." },
