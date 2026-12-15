@@ -1,17 +1,23 @@
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
-import { Suspense, lazy } from "react";
+import { Suspense, lazy, useEffect, useState } from "react";
 const StarsCanvas = lazy(() => import("../components/canvas/Stars"));
 
 const NotFound = () => {
+  // Render the stars only after hydration so the prerendered HTML and first client render match.
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => setMounted(true), []);
+
   return (
     <div className="relative min-h-screen">
       {/* Stars Background */}
-      <Suspense fallback={null}>
-        <div className="fixed inset-0 z-0 pointer-events-none">
-          <StarsCanvas />
-        </div>
-      </Suspense>
+      {mounted && (
+        <Suspense fallback={null}>
+          <div className="fixed inset-0 z-0 pointer-events-none">
+            <StarsCanvas />
+          </div>
+        </Suspense>
+      )}
 
       {/* 404 Content */}
       <div className="relative z-10 flex flex-col items-center justify-center min-h-screen px-4">
